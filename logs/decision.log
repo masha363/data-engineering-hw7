@@ -1,0 +1,170 @@
+2026-12-12 14:59:52,780 decision INFO старт: группа decision-service, модель qwen2.5:3b, нарезка на чанки False, пауза 0.0 с
+2026-12-12 14:59:57,660 decision INFO назначена партиция vacancies[0], сохранённый offset группы: нет (читаем с начала)
+2026-12-12 15:00:21,629 decision INFO offset=0 vacancy_id=107279268 grade=middle format=гибрид 9.3 с | за запуск 1, 6.5 вак/мин
+2026-12-12 15:00:28,060 decision INFO offset=1 vacancy_id=107278968 grade=middle format=не указано 6.4 с | за запуск 2, 7.6 вак/мин
+2026-12-12 15:00:33,902 decision INFO offset=2 vacancy_id=107278694 grade=lead format=не указано 5.8 с | за запуск 3, 8.3 вак/мин
+2026-12-12 15:00:39,742 decision INFO offset=3 vacancy_id=107278589 grade=lead format=офис 5.8 с | за запуск 4, 8.8 вак/мин
+2026-12-12 15:00:47,081 decision INFO offset=4 vacancy_id=107278580 grade=senior format=офис 7.3 с | за запуск 5, 8.6 вак/мин
+2026-12-12 15:00:59,903 decision INFO offset=5 vacancy_id=107278409 grade=lead format=офис 12.8 с | за запуск 6, 7.6 вак/мин
+2026-12-12 15:01:06,203 decision INFO offset=6 vacancy_id=107277974 grade=senior format=удалённо 6.3 с | за запуск 7, 7.8 вак/мин
+2026-12-12 15:01:09,770 decision INFO offset=7 vacancy_id=107277665 grade=lead format=офис 3.6 с | за запуск 8, 8.4 вак/мин
+2026-12-12 15:01:20,064 decision INFO offset=8 vacancy_id=107277519 grade=middle format=не указано 10.3 с | за запуск 9, 8.0 вак/мин
+2026-12-12 15:01:25,442 decision INFO offset=9 vacancy_id=107276309 grade=lead format=не указано 5.4 с | за запуск 10, 8.2 вак/мин
+2026-12-12 15:01:34,460 decision INFO offset=10 vacancy_id=107275374 grade=middle format=удалённо 9.0 с | за запуск 11, 8.0 вак/мин
+2026-12-12 15:01:39,564 decision INFO offset=11 vacancy_id=107272651 grade=middle format=удалённо 5.1 с | за запуск 12, 8.3 вак/мин
+2026-12-12 15:01:48,782 decision INFO offset=12 vacancy_id=107272609 grade=lead format=не указано 9.2 с | за запуск 13, 8.1 вак/мин
+2026-12-12 15:01:59,729 decision INFO offset=13 vacancy_id=107158639 grade=middle format=не указано 10.9 с | за запуск 14, 7.8 вак/мин
+2026-12-12 15:02:16,358 decision INFO offset=14 vacancy_id=107158306 grade=senior format=гибрид 16.6 с | за запуск 15, 7.3 вак/мин
+2026-12-12 15:02:31,786 decision INFO offset=15 vacancy_id=107157666 grade=senior format=гибрид 15.4 с | за запуск 16, 6.9 вак/мин
+2026-12-12 15:02:50,142 decision INFO offset=16 vacancy_id=107157470 grade=junior format=гибрид 18.4 с | за запуск 17, 6.5 вак/мин
+2026-12-12 15:03:03,579 decision INFO offset=17 vacancy_id=107157371 grade=middle format=офис 13.4 с | за запуск 18, 6.3 вак/мин
+2026-12-12 15:03:10,129 decision INFO offset=18 vacancy_id=107157231 grade=middle format=удалённо 6.5 с | за запуск 19, 6.4 вак/мин
+2026-12-12 15:03:22,005 decision INFO offset=19 vacancy_id=107156971 grade=lead format=офис 11.9 с | за запуск 20, 6.3 вак/мин
+2026-12-12 15:03:35,337 decision INFO offset=20 vacancy_id=107156272 grade=middle format=гибрид 13.3 с | за запуск 21, 6.2 вак/мин
+2026-12-12 15:03:44,323 decision INFO offset=21 vacancy_id=107156029 grade=lead format=офис 9.0 с | за запуск 22, 6.2 вак/мин
+2026-12-12 15:03:52,910 decision INFO offset=22 vacancy_id=107155280 grade=lead format=офис 8.6 с | за запуск 23, 6.3 вак/мин
+2026-12-12 15:04:05,870 decision INFO offset=23 vacancy_id=107155150 grade=senior format=офис 13.0 с | за запуск 24, 6.2 вак/мин
+2026-12-12 15:04:19,230 decision INFO offset=24 vacancy_id=107155082 grade=senior format=не указано 13.4 с | за запуск 25, 6.1 вак/мин
+2026-12-12 15:04:29,763 decision INFO offset=25 vacancy_id=107155032 grade=middle format=не указано 10.5 с | за запуск 26, 6.1 вак/мин
+2026-12-12 15:04:39,563 decision INFO offset=26 vacancy_id=107153732 grade=middle format=не указано 9.8 с | за запуск 27, 6.1 вак/мин
+2026-12-12 15:04:48,651 decision INFO offset=27 vacancy_id=107153660 grade=middle format=офис 9.1 с | за запуск 28, 6.1 вак/мин
+2026-12-12 15:04:57,509 decision INFO offset=28 vacancy_id=107153086 grade=lead format=удалённо 8.9 с | за запуск 29, 6.1 вак/мин
+2026-12-12 15:05:03,379 decision INFO offset=29 vacancy_id=107147996 grade=middle format=офис 5.9 с | за запуск 30, 6.2 вак/мин
+2026-12-12 15:05:20,557 decision INFO offset=30 vacancy_id=107146448 grade=junior format=гибрид 17.2 с | за запуск 31, 6.0 вак/мин
+2026-12-12 15:05:27,808 decision INFO offset=31 vacancy_id=107145065 grade=middle format=гибрид 7.2 с | за запуск 32, 6.1 вак/мин
+2026-12-12 15:05:36,867 decision INFO offset=32 vacancy_id=107143932 grade=senior format=гибрид 9.1 с | за запуск 33, 6.1 вак/мин
+2026-12-12 15:05:48,296 decision INFO offset=33 vacancy_id=107141923 grade=middle format=гибрид 11.4 с | за запуск 34, 6.1 вак/мин
+2026-12-12 15:05:53,590 decision INFO offset=34 vacancy_id=107141239 grade=lead format=офис 5.3 с | за запуск 35, 6.2 вак/мин
+2026-12-12 15:06:04,171 decision INFO offset=35 vacancy_id=107140708 grade=senior format=офис 10.6 с | за запуск 36, 6.1 вак/мин
+2026-12-12 15:06:15,264 decision INFO offset=36 vacancy_id=107139855 grade=senior format=гибрид 11.1 с | за запуск 37, 6.1 вак/мин
+2026-12-12 15:06:24,650 decision INFO offset=37 vacancy_id=107139824 grade=middle format=не указано 9.4 с | за запуск 38, 6.1 вак/мин
+2026-12-12 15:06:36,569 decision INFO offset=38 vacancy_id=107139116 grade=senior format=не указано 11.9 с | за запуск 39, 6.1 вак/мин
+2026-12-12 15:06:44,586 decision INFO offset=39 vacancy_id=107137563 grade=middle format=гибрид 8.0 с | за запуск 40, 6.1 вак/мин
+2026-12-12 15:06:58,168 decision INFO offset=40 vacancy_id=107137262 grade=senior format=гибрид 13.6 с | за запуск 41, 6.1 вак/мин
+2026-12-12 15:07:09,100 decision INFO offset=41 vacancy_id=107135999 grade=middle format=офис 10.9 с | за запуск 42, 6.0 вак/мин
+2026-12-12 15:07:18,539 decision INFO offset=42 vacancy_id=107134820 grade=lead format=гибрид 9.4 с | за запуск 43, 6.1 вак/мин
+2026-12-12 15:07:25,544 decision INFO offset=43 vacancy_id=107132542 grade=junior format=гибрид 7.0 с | за запуск 44, 6.1 вак/мин
+2026-12-12 15:07:38,912 decision INFO offset=44 vacancy_id=107132206 grade=middle format=удалённо 13.4 с | за запуск 45, 6.0 вак/мин
+2026-12-12 15:07:49,584 decision INFO offset=45 vacancy_id=107131931 grade=middle format=удалённо 10.7 с | за запуск 46, 6.0 вак/мин
+2026-12-12 15:07:55,996 decision INFO offset=46 vacancy_id=107130247 grade=middle format=удалённо 6.4 с | за запуск 47, 6.1 вак/мин
+2026-12-12 15:08:00,360 decision INFO offset=47 vacancy_id=107128999 grade=lead format=не указано 4.4 с | за запуск 48, 6.2 вак/мин
+2026-12-12 15:08:10,305 decision INFO offset=48 vacancy_id=107128640 grade=senior format=удалённо 9.9 с | за запуск 49, 6.2 вак/мин
+2026-12-12 15:08:16,148 decision INFO offset=49 vacancy_id=107124775 grade=middle format=удалённо 5.8 с | за запуск 50, 6.2 вак/мин
+2026-12-12 15:08:26,311 decision INFO offset=50 vacancy_id=107124360 grade=senior format=гибрид 10.2 с | за запуск 51, 6.2 вак/мин
+2026-12-12 15:08:37,909 decision INFO offset=51 vacancy_id=107122965 grade=middle format=гибрид 11.6 с | за запуск 52, 6.2 вак/мин
+2026-12-12 15:08:47,560 decision INFO offset=52 vacancy_id=107121915 grade=lead format=гибрид 9.6 с | за запуск 53, 6.2 вак/мин
+2026-12-12 15:08:54,490 decision INFO offset=53 vacancy_id=107121619 grade=senior format=гибрид 6.9 с | за запуск 54, 6.2 вак/мин
+2026-12-12 15:09:07,297 decision INFO offset=54 vacancy_id=107117266 grade=middle format=удалённо 12.8 с | за запуск 55, 6.2 вак/мин
+2026-12-12 15:09:22,949 decision INFO offset=55 vacancy_id=107116810 grade=lead format=гибрид 15.7 с | за запуск 56, 6.1 вак/мин
+2026-12-12 15:09:34,819 decision INFO offset=56 vacancy_id=107116390 grade=lead format=гибрид 11.9 с | за запуск 57, 6.1 вак/мин
+2026-12-12 15:09:52,652 decision INFO offset=57 vacancy_id=107115053 grade=senior format=офис 17.8 с | за запуск 58, 6.0 вак/мин
+2026-12-12 15:10:08,011 decision INFO offset=58 vacancy_id=107114427 grade=lead format=офис 15.4 с | за запуск 59, 5.9 вак/мин
+2026-12-12 15:10:19,581 decision INFO offset=59 vacancy_id=107113342 grade=lead format=гибрид 11.6 с | за запуск 60, 5.9 вак/мин
+2026-12-12 15:10:36,444 decision INFO offset=60 vacancy_id=107112253 grade=senior format=не указано 16.9 с | за запуск 61, 5.9 вак/мин
+2026-12-12 15:10:50,086 decision INFO offset=61 vacancy_id=107112122 grade=junior format=офис 13.6 с | за запуск 62, 5.8 вак/мин
+2026-12-12 15:10:59,575 decision INFO offset=62 vacancy_id=107111781 grade=middle format=гибрид 9.5 с | за запуск 63, 5.8 вак/мин
+2026-12-12 15:11:07,008 decision INFO offset=63 vacancy_id=107111499 grade=senior format=гибрид 7.4 с | за запуск 64, 5.9 вак/мин
+2026-12-12 15:11:17,256 decision INFO offset=64 vacancy_id=107110771 grade=middle format=не указано 10.2 с | за запуск 65, 5.9 вак/мин
+2026-12-12 15:11:23,959 decision INFO offset=65 vacancy_id=107109254 grade=junior format=офис 6.7 с | за запуск 66, 5.9 вак/мин
+2026-12-12 15:11:36,945 decision INFO offset=66 vacancy_id=107109000 grade=senior format=гибрид 13.0 с | за запуск 67, 5.9 вак/мин
+2026-12-12 15:11:56,119 decision INFO offset=67 vacancy_id=107108479 grade=junior format=не указано 19.2 с | за запуск 68, 5.8 вак/мин
+2026-12-12 15:12:11,084 decision INFO offset=68 vacancy_id=107107728 grade=lead format=не указано 15.0 с | за запуск 69, 5.8 вак/мин
+2026-12-12 15:12:25,174 decision INFO offset=69 vacancy_id=107101330 grade=middle format=офис 14.1 с | за запуск 70, 5.7 вак/мин
+2026-12-12 15:12:37,728 decision INFO offset=70 vacancy_id=107100677 grade=middle format=офис 12.6 с | за запуск 71, 5.7 вак/мин
+2026-12-12 15:12:47,426 decision INFO offset=71 vacancy_id=107097860 grade=middle format=гибрид 9.7 с | за запуск 72, 5.7 вак/мин
+2026-12-12 15:13:01,295 decision INFO offset=72 vacancy_id=107096109 grade=lead format=не указано 13.9 с | за запуск 73, 5.7 вак/мин
+2026-12-12 15:13:12,680 decision INFO offset=73 vacancy_id=107006665 grade=middle format=не указано 11.4 с | за запуск 74, 5.7 вак/мин
+2026-12-12 15:13:22,962 decision INFO offset=74 vacancy_id=106944335 grade=middle format=не указано 10.3 с | за запуск 75, 5.7 вак/мин
+2026-12-12 15:15:31,004 decision INFO старт: группа decision-service, модель qwen2.5:3b, нарезка на чанки False, пауза 0.0 с
+2026-12-12 15:15:34,649 decision INFO назначена партиция vacancies[0], сохранённый offset группы: 75
+2026-12-12 15:15:36,605 decision INFO offset=75 vacancy_id=106940632 grade=senior format=удалённо 1.8 с | за запуск 1, 32.5 вак/мин
+2026-12-12 15:15:50,069 decision INFO offset=76 vacancy_id=106873793 grade=lead format=не указано 13.5 с | за запуск 2, 7.8 вак/мин
+2026-12-12 15:15:56,421 decision INFO offset=77 vacancy_id=106866398 grade=lead format=офис 6.3 с | за запуск 3, 8.3 вак/мин
+2026-12-12 15:16:03,056 decision INFO offset=78 vacancy_id=106861536 grade=senior format=удалённо 6.6 с | за запуск 4, 8.5 вак/мин
+2026-12-12 15:16:09,946 decision INFO offset=79 vacancy_id=106859274 grade=lead format=офис 6.9 с | за запуск 5, 8.5 вак/мин
+2026-12-12 15:16:17,702 decision INFO offset=80 vacancy_id=106857806 grade=middle format=не указано 7.8 с | за запуск 6, 8.4 вак/мин
+2026-12-12 15:16:27,412 decision INFO offset=81 vacancy_id=106856280 grade=middle format=удалённо 9.7 с | за запуск 7, 8.0 вак/мин
+2026-12-12 15:16:36,784 decision INFO offset=82 vacancy_id=106854664 grade=junior format=гибрид 9.4 с | за запуск 8, 7.7 вак/мин
+2026-12-12 15:16:45,766 decision INFO offset=83 vacancy_id=106854415 grade=middle format=офис 9.0 с | за запуск 9, 7.6 вак/мин
+2026-12-12 15:16:56,178 decision INFO offset=84 vacancy_id=106854118 grade=middle format=гибрид 10.4 с | за запуск 10, 7.4 вак/мин
+2026-12-12 15:17:08,503 decision INFO offset=85 vacancy_id=106853785 grade=senior format=не указано 12.3 с | за запуск 11, 7.0 вак/мин
+2026-12-12 15:17:18,714 decision INFO offset=86 vacancy_id=106853260 grade=junior format=офис 10.2 с | за запуск 12, 6.9 вак/мин
+2026-12-12 15:17:28,894 decision INFO offset=87 vacancy_id=106850976 grade=senior format=гибрид 10.2 с | за запуск 13, 6.8 вак/мин
+2026-12-12 15:17:37,205 decision INFO offset=88 vacancy_id=106849249 grade=lead format=гибрид 8.3 с | за запуск 14, 6.9 вак/мин
+2026-12-12 15:17:55,696 decision INFO offset=89 vacancy_id=106849116 grade=middle format=не указано 18.5 с | за запуск 15, 6.4 вак/мин
+2026-12-12 15:18:07,106 decision INFO offset=90 vacancy_id=106846907 grade=senior format=не указано 11.4 с | за запуск 16, 6.3 вак/мин
+2026-12-12 15:18:19,736 decision INFO offset=91 vacancy_id=106844142 grade=middle format=удалённо 12.6 с | за запуск 17, 6.2 вак/мин
+2026-12-12 15:18:31,701 decision INFO offset=92 vacancy_id=106841586 grade=lead format=гибрид 12.0 с | за запуск 18, 6.1 вак/мин
+2026-12-12 15:18:40,182 decision INFO offset=93 vacancy_id=106839598 grade=middle format=удалённо 8.5 с | за запуск 19, 6.1 вак/мин
+2026-12-12 15:18:51,616 decision INFO offset=94 vacancy_id=106839104 grade=senior format=не указано 11.4 с | за запуск 20, 6.1 вак/мин
+2026-12-12 15:18:58,264 decision INFO offset=95 vacancy_id=106837053 grade=junior format=офис 6.6 с | за запуск 21, 6.2 вак/мин
+2026-12-12 15:19:08,496 decision INFO offset=96 vacancy_id=106836867 grade=lead format=офис 10.2 с | за запуск 22, 6.2 вак/мин
+2026-12-12 15:19:21,014 decision INFO offset=97 vacancy_id=106836828 grade=lead format=удалённо 12.5 с | за запуск 23, 6.1 вак/мин
+2026-12-12 15:19:25,894 decision INFO offset=98 vacancy_id=106835860 grade=middle format=удалённо 4.9 с | за запуск 24, 6.2 вак/мин
+2026-12-12 15:19:38,411 decision INFO offset=99 vacancy_id=106835503 grade=middle format=гибрид 12.5 с | за запуск 25, 6.2 вак/мин
+2026-12-12 15:19:50,145 decision INFO offset=100 vacancy_id=106835182 grade=middle format=офис 11.7 с | за запуск 26, 6.1 вак/мин
+2026-12-12 15:19:59,883 decision INFO offset=101 vacancy_id=106831378 grade=middle format=гибрид 9.7 с | за запуск 27, 6.1 вак/мин
+2026-12-12 15:20:15,296 decision INFO offset=102 vacancy_id=106830047 grade=middle format=гибрид 15.4 с | за запуск 28, 6.0 вак/мин
+2026-12-12 15:20:31,883 decision INFO offset=103 vacancy_id=106829905 grade=senior format=удалённо 16.6 с | за запуск 29, 5.9 вак/мин
+2026-12-12 15:20:43,607 decision INFO offset=104 vacancy_id=106828871 grade=junior format=не указано 11.7 с | за запуск 30, 5.8 вак/мин
+2026-12-12 15:20:59,341 decision INFO offset=105 vacancy_id=106827920 grade=senior format=удалённо 15.7 с | за запуск 31, 5.7 вак/мин
+2026-12-12 15:21:15,510 decision INFO offset=106 vacancy_id=106826881 grade=middle format=гибрид 16.2 с | за запуск 32, 5.6 вак/мин
+2026-12-12 15:21:27,261 decision INFO offset=107 vacancy_id=106825087 grade=middle format=гибрид 11.7 с | за запуск 33, 5.6 вак/мин
+2026-12-12 15:21:40,299 decision INFO offset=108 vacancy_id=106820900 grade=junior format=офис 13.0 с | за запуск 34, 5.6 вак/мин
+2026-12-12 15:21:48,502 decision INFO offset=109 vacancy_id=106819788 grade=middle format=офис 8.2 с | за запуск 35, 5.6 вак/мин
+2026-12-12 15:22:01,904 decision INFO offset=110 vacancy_id=106812485 grade=senior format=удалённо 13.4 с | за запуск 36, 5.6 вак/мин
+2026-12-12 15:22:10,710 decision INFO offset=111 vacancy_id=106811881 grade=middle format=офис 8.8 с | за запуск 37, 5.6 вак/мин
+2026-12-12 15:22:25,296 decision INFO offset=112 vacancy_id=106811588 grade=middle format=офис 14.6 с | за запуск 38, 5.6 вак/мин
+2026-12-12 15:22:40,682 decision INFO offset=113 vacancy_id=106808172 grade=senior format=гибрид 15.4 с | за запуск 39, 5.5 вак/мин
+2026-12-12 15:22:54,176 decision INFO offset=114 vacancy_id=106807459 grade=senior format=гибрид 13.5 с | за запуск 40, 5.5 вак/мин
+2026-12-12 15:23:08,643 decision INFO offset=115 vacancy_id=106803346 grade=middle format=гибрид 14.5 с | за запуск 41, 5.4 вак/мин
+2026-12-12 15:23:19,436 decision INFO offset=116 vacancy_id=106705155 grade=middle format=не указано 10.8 с | за запуск 42, 5.4 вак/мин
+2026-12-12 15:23:30,645 decision INFO offset=117 vacancy_id=106673853 grade=middle format=гибрид 11.2 с | за запуск 43, 5.4 вак/мин
+2026-12-12 15:23:43,064 decision INFO offset=118 vacancy_id=106673003 grade=middle format=офис 12.4 с | за запуск 44, 5.4 вак/мин
+2026-12-12 15:23:52,214 decision INFO offset=119 vacancy_id=106671948 grade=senior format=офис 9.1 с | за запуск 45, 5.4 вак/мин
+2026-12-12 15:24:05,879 decision INFO offset=120 vacancy_id=106671827 grade=middle format=не указано 13.7 с | за запуск 46, 5.4 вак/мин
+2026-12-12 15:24:20,860 decision INFO offset=121 vacancy_id=106671400 grade=middle format=не указано 15.0 с | за запуск 47, 5.4 вак/мин
+2026-12-12 15:24:41,756 decision INFO offset=122 vacancy_id=106671382 grade=middle format=офис 20.9 с | за запуск 48, 5.3 вак/мин
+2026-12-12 15:24:50,962 decision INFO offset=123 vacancy_id=106671023 grade=senior format=гибрид 9.2 с | за запуск 49, 5.3 вак/мин
+2026-12-12 15:25:07,797 decision INFO offset=124 vacancy_id=106670761 grade=middle format=не указано 16.8 с | за запуск 50, 5.2 вак/мин
+2026-12-12 15:25:18,026 decision INFO offset=125 vacancy_id=106668357 grade=middle format=удалённо 10.2 с | за запуск 51, 5.2 вак/мин
+2026-12-12 15:25:29,571 decision INFO offset=126 vacancy_id=106668236 grade=senior format=удалённо 11.5 с | за запуск 52, 5.2 вак/мин
+2026-12-12 15:25:39,538 decision INFO offset=127 vacancy_id=106667762 grade=junior format=офис 10.0 с | за запуск 53, 5.3 вак/мин
+2026-12-12 15:25:48,952 decision INFO offset=128 vacancy_id=106667613 grade=middle format=гибрид 9.4 с | за запуск 54, 5.3 вак/мин
+2026-12-12 15:26:00,327 decision INFO offset=129 vacancy_id=106667458 grade=middle format=гибрид 11.4 с | за запуск 55, 5.3 вак/мин
+2026-12-12 15:26:09,361 decision INFO offset=130 vacancy_id=106666880 grade=senior format=офис 9.0 с | за запуск 56, 5.3 вак/мин
+2026-12-12 15:26:29,591 decision INFO offset=131 vacancy_id=106666550 grade=lead format=гибрид 20.2 с | за запуск 57, 5.2 вак/мин
+2026-12-12 15:26:37,155 decision INFO offset=132 vacancy_id=106666436 grade=junior format=гибрид 7.6 с | за запуск 58, 5.3 вак/мин
+2026-12-12 15:26:49,275 decision INFO offset=133 vacancy_id=106666392 grade=senior format=офис 12.1 с | за запуск 59, 5.2 вак/мин
+2026-12-12 15:27:02,802 decision INFO offset=134 vacancy_id=106665877 grade=middle format=удалённо 13.5 с | за запуск 60, 5.2 вак/мин
+2026-12-12 15:27:12,509 decision INFO offset=135 vacancy_id=106664253 grade=middle format=гибрид 9.7 с | за запуск 61, 5.2 вак/мин
+2026-12-12 15:27:23,111 decision INFO offset=136 vacancy_id=106663450 grade=junior format=не указано 10.6 с | за запуск 62, 5.3 вак/мин
+2026-12-12 15:27:35,717 decision INFO offset=137 vacancy_id=106663149 grade=middle format=не указано 12.6 с | за запуск 63, 5.2 вак/мин
+2026-12-12 15:27:47,843 decision INFO offset=138 vacancy_id=106662062 grade=senior format=удалённо 12.1 с | за запуск 64, 5.2 вак/мин
+2026-12-12 15:27:58,001 decision INFO offset=139 vacancy_id=106659345 grade=middle format=гибрид 10.2 с | за запуск 65, 5.2 вак/мин
+2026-12-12 15:28:06,094 decision INFO offset=140 vacancy_id=106657804 grade=middle format=не указано 8.1 с | за запуск 66, 5.3 вак/мин
+2026-12-12 15:28:21,445 decision INFO offset=141 vacancy_id=106657618 grade=middle format=гибрид 15.3 с | за запуск 67, 5.2 вак/мин
+2026-12-12 15:28:29,972 decision INFO offset=142 vacancy_id=106655707 grade=middle format=офис 8.5 с | за запуск 68, 5.3 вак/мин
+2026-12-12 15:28:43,637 decision INFO offset=143 vacancy_id=106654408 grade=senior format=гибрид 13.7 с | за запуск 69, 5.2 вак/мин
+2026-12-12 15:28:48,578 decision INFO offset=144 vacancy_id=106654104 grade=lead format=не указано 4.9 с | за запуск 70, 5.3 вак/мин
+2026-12-12 15:29:00,276 decision INFO offset=145 vacancy_id=106653172 grade=senior format=гибрид 11.7 с | за запуск 71, 5.3 вак/мин
+2026-12-12 15:29:11,680 decision INFO offset=146 vacancy_id=106652938 grade=senior format=не указано 11.4 с | за запуск 72, 5.3 вак/мин
+2026-12-12 15:29:19,733 decision INFO offset=147 vacancy_id=106652695 grade=lead format=гибрид 8.1 с | за запуск 73, 5.3 вак/мин
+2026-12-12 15:29:27,282 decision INFO offset=148 vacancy_id=106652654 grade=middle format=гибрид 7.5 с | за запуск 74, 5.3 вак/мин
+2026-12-12 15:29:39,631 decision INFO offset=149 vacancy_id=106650343 grade=middle format=не указано 12.3 с | за запуск 75, 5.3 вак/мин
+2026-12-12 16:50:24,537 decision INFO назначена партиция vacancies[0], сохранённый offset группы: 150
+2026-12-12 17:06:11,480 decision INFO назначена партиция vacancies[0], сохранённый offset группы: 150
+2026-12-13 14:06:56,685 decision INFO назначена партиция vacancies[0], сохранённый offset группы: 150
+2026-12-13 15:23:32,793 decision INFO назначена партиция vacancies[0], сохранённый offset группы: 150
+2026-12-13 16:42:03,559 decision INFO назначена партиция vacancies[0], сохранённый offset группы: 150
+2026-12-13 17:57:45,376 decision INFO назначена партиция vacancies[0], сохранённый offset группы: 150
+2026-12-13 20:43:28,587 decision INFO назначена партиция vacancies[0], сохранённый offset группы: 150
+2026-12-13 22:45:23,725 decision INFO назначена партиция vacancies[0], сохранённый offset группы: 150
+2026-12-14 00:36:16,565 decision INFO назначена партиция vacancies[0], сохранённый offset группы: 150
+2026-12-14 01:53:41,772 decision INFO назначена партиция vacancies[0], сохранённый offset группы: 150
+2026-12-14 03:54:40,929 decision INFO назначена партиция vacancies[0], сохранённый offset группы: 150
+2026-12-14 06:05:50,358 decision INFO назначена партиция vacancies[0], сохранённый offset группы: 150
+2026-12-14 07:13:58,970 decision INFO назначена партиция vacancies[0], сохранённый offset группы: 150
+2026-12-14 08:35:53,572 decision INFO назначена партиция vacancies[0], сохранённый offset группы: 150
+2026-12-14 10:37:47,210 decision INFO назначена партиция vacancies[0], сохранённый offset группы: 150
+2026-12-14 11:47:42,585 decision INFO назначена партиция vacancies[0], сохранённый offset группы: 150

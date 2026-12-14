@@ -1,0 +1,301 @@
+2026-12-12 14:59:54,156 sink INFO старт: таблица lake.stream.answers, уже записано 0
+2026-12-12 15:00:24,669 sink INFO записано 1 (offsets 0–0), всего в таблице 1
+2026-12-12 15:00:29,950 sink INFO записано 1 (offsets 1–1), всего в таблице 2
+2026-12-12 15:00:35,212 sink INFO записано 1 (offsets 2–2), всего в таблице 3
+2026-12-12 15:00:41,019 sink INFO записано 1 (offsets 3–3), всего в таблице 4
+2026-12-12 15:00:51,381 sink INFO записано 1 (offsets 4–4), всего в таблице 5
+2026-12-12 15:01:01,705 sink INFO записано 1 (offsets 5–5), всего в таблице 6
+2026-12-12 15:01:07,039 sink INFO записано 1 (offsets 6–6), всего в таблице 7
+2026-12-12 15:01:12,425 sink INFO записано 1 (offsets 7–7), всего в таблице 8
+2026-12-12 15:01:23,111 sink INFO записано 1 (offsets 8–8), всего в таблице 9
+2026-12-12 15:01:28,417 sink INFO записано 1 (offsets 9–9), всего в таблице 10
+2026-12-12 15:01:38,863 sink INFO записано 1 (offsets 10–10), всего в таблице 11
+2026-12-12 15:01:44,156 sink INFO записано 1 (offsets 11–11), всего в таблице 12
+2026-12-12 15:01:49,973 sink INFO записано 1 (offsets 12–12), всего в таблице 13
+2026-12-12 15:02:05,070 sink INFO записано 1 (offsets 13–13), всего в таблице 14
+2026-12-12 15:02:23,736 sink INFO записано 1 (offsets 14–14), всего в таблице 15
+2026-12-12 15:02:38,327 sink INFO записано 1 (offsets 15–15), всего в таблице 16
+2026-12-12 15:02:55,680 sink INFO записано 1 (offsets 16–16), всего в таблице 17
+2026-12-12 15:03:06,225 sink INFO записано 1 (offsets 17–17), всего в таблице 18
+2026-12-12 15:03:12,057 sink INFO записано 1 (offsets 18–18), всего в таблице 19
+2026-12-12 15:03:23,085 sink INFO записано 1 (offsets 19–19), всего в таблице 20
+2026-12-12 15:03:39,503 sink INFO записано 1 (offsets 20–20), всего в таблице 21
+2026-12-12 15:03:45,491 sink INFO записано 1 (offsets 21–21), всего в таблице 22
+2026-12-12 15:03:58,389 sink INFO записано 1 (offsets 22–22), всего в таблице 23
+2026-12-12 15:04:09,641 sink INFO записано 1 (offsets 23–23), всего в таблице 24
+2026-12-12 15:04:20,105 sink INFO записано 1 (offsets 24–24), всего в таблице 25
+2026-12-12 15:04:30,730 sink INFO записано 1 (offsets 25–25), всего в таблице 26
+2026-12-12 15:04:41,663 sink INFO записано 1 (offsets 26–26), всего в таблице 27
+2026-12-12 15:04:52,080 sink INFO записано 1 (offsets 27–27), всего в таблице 28
+2026-12-12 15:05:02,420 sink INFO записано 1 (offsets 28–28), всего в таблице 29
+2026-12-12 15:05:08,843 sink INFO записано 1 (offsets 29–29), всего в таблице 30
+2026-12-12 15:05:24,769 sink INFO записано 1 (offsets 30–30), всего в таблице 31
+2026-12-12 15:05:32,264 sink INFO записано 1 (offsets 31–31), всего в таблице 32
+2026-12-12 15:05:38,267 sink INFO записано 1 (offsets 32–32), всего в таблице 33
+2026-12-12 15:05:49,650 sink INFO записано 1 (offsets 33–33), всего в таблице 34
+2026-12-12 15:05:55,583 sink INFO записано 1 (offsets 34–34), всего в таблице 35
+2026-12-12 15:06:07,260 sink INFO записано 1 (offsets 35–35), всего в таблице 36
+2026-12-12 15:06:18,068 sink INFO записано 1 (offsets 36–36), всего в таблице 37
+2026-12-12 15:06:28,429 sink INFO записано 1 (offsets 37–37), всего в таблице 38
+2026-12-12 15:06:38,815 sink INFO записано 1 (offsets 38–38), всего в таблице 39
+2026-12-12 15:06:49,148 sink INFO записано 1 (offsets 39–39), всего в таблице 40
+2026-12-12 15:06:59,455 sink INFO записано 1 (offsets 40–40), всего в таблице 41
+2026-12-12 15:07:09,780 sink INFO записано 1 (offsets 41–41), всего в таблице 42
+2026-12-12 15:07:20,084 sink INFO записано 1 (offsets 42–42), всего в таблице 43
+2026-12-12 15:07:30,412 sink INFO записано 1 (offsets 43–43), всего в таблице 44
+2026-12-12 15:07:40,984 sink INFO записано 1 (offsets 44–44), всего в таблице 45
+2026-12-12 15:07:51,306 sink INFO записано 1 (offsets 45–45), всего в таблице 46
+2026-12-12 15:07:56,667 sink INFO записано 1 (offsets 46–46), всего в таблице 47
+2026-12-12 15:08:02,064 sink INFO записано 1 (offsets 47–47), всего в таблице 48
+2026-12-12 15:08:13,283 sink INFO записано 1 (offsets 48–48), всего в таблице 49
+2026-12-12 15:08:18,565 sink INFO записано 1 (offsets 49–49), всего в таблице 50
+2026-12-12 15:08:28,939 sink INFO записано 1 (offsets 50–50), всего в таблице 51
+2026-12-12 15:08:39,224 sink INFO записано 1 (offsets 51–51), всего в таблице 52
+2026-12-12 15:08:49,548 sink INFO записано 1 (offsets 52–52), всего в таблице 53
+2026-12-12 15:08:54,851 sink INFO записано 1 (offsets 53–53), всего в таблице 54
+2026-12-12 15:09:10,393 sink INFO записано 1 (offsets 54–54), всего в таблице 55
+2026-12-12 15:09:26,808 sink INFO записано 1 (offsets 55–55), всего в таблице 56
+2026-12-12 15:09:38,807 sink INFO записано 1 (offsets 56–56), всего в таблице 57
+2026-12-12 15:09:54,532 sink INFO записано 1 (offsets 57–57), всего в таблице 58
+2026-12-12 15:10:10,043 sink INFO записано 1 (offsets 58–58), всего в таблице 59
+2026-12-12 15:10:20,387 sink INFO записано 1 (offsets 59–59), всего в таблице 60
+2026-12-12 15:10:41,339 sink INFO записано 1 (offsets 60–60), всего в таблице 61
+2026-12-12 15:10:51,670 sink INFO записано 1 (offsets 61–61), всего в таблице 62
+2026-12-12 15:11:02,041 sink INFO записано 1 (offsets 62–62), всего в таблице 63
+2026-12-12 15:11:07,544 sink INFO записано 1 (offsets 63–63), всего в таблице 64
+2026-12-12 15:11:18,909 sink INFO записано 1 (offsets 64–64), всего в таблице 65
+2026-12-12 15:11:29,296 sink INFO записано 1 (offsets 65–65), всего в таблице 66
+2026-12-12 15:11:39,726 sink INFO записано 1 (offsets 66–66), всего в таблице 67
+2026-12-12 15:12:00,100 sink INFO записано 1 (offsets 67–67), всего в таблице 68
+2026-12-12 15:12:15,441 sink INFO записано 1 (offsets 68–68), всего в таблице 69
+2026-12-12 15:12:25,834 sink INFO записано 1 (offsets 69–69), всего в таблице 70
+2026-12-12 15:12:41,169 sink INFO записано 1 (offsets 70–70), всего в таблице 71
+2026-12-12 15:12:51,539 sink INFO записано 1 (offsets 71–71), всего в таблице 72
+2026-12-12 15:13:01,930 sink INFO записано 1 (offsets 72–72), всего в таблице 73
+2026-12-12 15:13:17,255 sink INFO записано 1 (offsets 73–73), всего в таблице 74
+2026-12-12 15:13:27,592 sink INFO записано 1 (offsets 74–74), всего в таблице 75
+2026-12-12 15:15:38,208 sink INFO записано 1 (offsets 75–75), всего в таблице 76
+2026-12-12 15:15:53,546 sink INFO записано 1 (offsets 76–76), всего в таблице 77
+2026-12-12 15:15:59,302 sink INFO записано 1 (offsets 77–77), всего в таблице 78
+2026-12-12 15:16:04,640 sink INFO записано 1 (offsets 78–78), всего в таблице 79
+2026-12-12 15:16:14,968 sink INFO записано 1 (offsets 79–79), всего в таблице 80
+2026-12-12 15:16:20,286 sink INFO записано 1 (offsets 80–80), всего в таблице 81
+2026-12-12 15:16:30,980 sink INFO записано 1 (offsets 81–81), всего в таблице 82
+2026-12-12 15:16:41,346 sink INFO записано 1 (offsets 82–82), всего в таблице 83
+2026-12-12 15:16:46,755 sink INFO записано 1 (offsets 83–83), всего в таблице 84
+2026-12-12 15:16:57,145 sink INFO записано 1 (offsets 84–84), всего в таблице 85
+2026-12-12 15:17:12,505 sink INFO записано 1 (offsets 85–85), всего в таблице 86
+2026-12-12 15:17:22,965 sink INFO записано 1 (offsets 86–86), всего в таблице 87
+2026-12-12 15:17:33,397 sink INFO записано 1 (offsets 87–87), всего в таблице 88
+2026-12-12 15:17:39,096 sink INFO записано 1 (offsets 88–88), всего в таблице 89
+2026-12-12 15:17:59,472 sink INFO записано 1 (offsets 89–89), всего в таблице 90
+2026-12-12 15:18:11,087 sink INFO записано 1 (offsets 90–90), всего в таблице 91
+2026-12-12 15:18:22,364 sink INFO записано 1 (offsets 91–91), всего в таблице 92
+2026-12-12 15:18:33,437 sink INFO записано 1 (offsets 92–92), всего в таблице 93
+2026-12-12 15:18:44,524 sink INFO записано 1 (offsets 93–93), всего в таблице 94
+2026-12-12 15:18:54,929 sink INFO записано 1 (offsets 94–94), всего в таблице 95
+2026-12-12 15:19:00,602 sink INFO записано 1 (offsets 95–95), всего в таблице 96
+2026-12-12 15:19:13,053 sink INFO записано 1 (offsets 96–96), всего в таблице 97
+2026-12-12 15:19:23,490 sink INFO записано 1 (offsets 97–97), всего в таблице 98
+2026-12-12 15:19:28,962 sink INFO записано 1 (offsets 98–98), всего в таблице 99
+2026-12-12 15:19:39,335 sink INFO записано 1 (offsets 99–99), всего в таблице 100
+2026-12-12 15:19:54,738 sink INFO записано 1 (offsets 100–100), всего в таблице 101
+2026-12-12 15:20:05,073 sink INFO записано 1 (offsets 101–101), всего в таблице 102
+2026-12-12 15:20:20,779 sink INFO записано 1 (offsets 102–102), всего в таблице 103
+2026-12-12 15:20:36,316 sink INFO записано 1 (offsets 103–103), всего в таблице 104
+2026-12-12 15:20:46,747 sink INFO записано 1 (offsets 104–104), всего в таблице 105
+2026-12-12 15:21:02,333 sink INFO записано 1 (offsets 105–105), всего в таблице 106
+2026-12-12 15:21:18,112 sink INFO записано 1 (offsets 106–106), всего в таблице 107
+2026-12-12 15:21:28,830 sink INFO записано 1 (offsets 107–107), всего в таблице 108
+2026-12-12 15:21:44,272 sink INFO записано 1 (offsets 108–108), всего в таблице 109
+2026-12-12 15:21:49,776 sink INFO записано 1 (offsets 109–109), всего в таблице 110
+2026-12-12 15:22:05,177 sink INFO записано 1 (offsets 110–110), всего в таблице 111
+2026-12-12 15:22:15,624 sink INFO записано 1 (offsets 111–111), всего в таблице 112
+2026-12-12 15:22:26,080 sink INFO записано 1 (offsets 112–112), всего в таблице 113
+2026-12-12 15:22:41,500 sink INFO записано 1 (offsets 113–113), всего в таблице 114
+2026-12-12 15:22:56,930 sink INFO записано 1 (offsets 114–114), всего в таблице 115
+2026-12-12 15:23:12,343 sink INFO записано 1 (offsets 115–115), всего в таблице 116
+2026-12-12 15:23:22,692 sink INFO записано 1 (offsets 116–116), всего в таблице 117
+2026-12-12 15:23:33,057 sink INFO записано 1 (offsets 117–117), всего в таблице 118
+2026-12-12 15:23:43,523 sink INFO записано 1 (offsets 118–118), всего в таблице 119
+2026-12-12 15:23:53,941 sink INFO записано 1 (offsets 119–119), всего в таблице 120
+2026-12-12 15:24:09,545 sink INFO записано 1 (offsets 120–120), всего в таблице 121
+2026-12-12 15:24:29,643 sink INFO записано 1 (offsets 121–121), всего в таблице 122
+2026-12-12 15:24:46,421 sink INFO записано 1 (offsets 122–122), всего в таблице 123
+2026-12-12 15:24:51,891 sink INFO записано 1 (offsets 123–123), всего в таблице 124
+2026-12-12 15:25:12,776 sink INFO записано 1 (offsets 124–124), всего в таблице 125
+2026-12-12 15:25:23,236 sink INFO записано 1 (offsets 125–125), всего в таблице 126
+2026-12-12 15:25:33,587 sink INFO записано 1 (offsets 126–126), всего в таблице 127
+2026-12-12 15:25:43,997 sink INFO записано 1 (offsets 127–127), всего в таблице 128
+2026-12-12 15:25:49,517 sink INFO записано 1 (offsets 128–128), всего в таблице 129
+2026-12-12 15:26:04,881 sink INFO записано 1 (offsets 129–129), всего в таблице 130
+2026-12-12 15:26:10,295 sink INFO записано 1 (offsets 130–130), всего в таблице 131
+2026-12-12 15:26:30,913 sink INFO записано 1 (offsets 131–131), всего в таблице 132
+2026-12-12 15:26:41,225 sink INFO записано 1 (offsets 132–132), всего в таблице 133
+2026-12-12 15:26:51,602 sink INFO записано 1 (offsets 133–133), всего в таблице 134
+2026-12-12 15:27:07,006 sink INFO записано 1 (offsets 134–134), всего в таблице 135
+2026-12-12 15:27:17,346 sink INFO записано 1 (offsets 135–135), всего в таблице 136
+2026-12-12 15:27:27,696 sink INFO записано 1 (offsets 136–136), всего в таблице 137
+2026-12-12 15:27:38,274 sink INFO записано 1 (offsets 137–137), всего в таблице 138
+2026-12-12 15:27:48,702 sink INFO записано 1 (offsets 138–138), всего в таблице 139
+2026-12-12 15:27:59,050 sink INFO записано 1 (offsets 139–139), всего в таблице 140
+2026-12-12 15:28:09,464 sink INFO записано 1 (offsets 140–140), всего в таблице 141
+2026-12-12 15:28:24,868 sink INFO записано 1 (offsets 141–141), всего в таблице 142
+2026-12-12 15:28:35,236 sink INFO записано 1 (offsets 142–142), всего в таблице 143
+2026-12-12 15:28:45,580 sink INFO записано 1 (offsets 143–143), всего в таблице 144
+2026-12-12 15:28:51,078 sink INFO записано 1 (offsets 144–144), всего в таблице 145
+2026-12-12 15:29:01,418 sink INFO записано 1 (offsets 145–145), всего в таблице 146
+2026-12-12 15:29:16,864 sink INFO записано 1 (offsets 146–146), всего в таблице 147
+2026-12-12 15:29:22,182 sink INFO записано 1 (offsets 147–147), всего в таблице 148
+2026-12-12 15:29:32,546 sink INFO записано 1 (offsets 148–148), всего в таблице 149
+2026-12-12 15:29:42,922 sink INFO записано 1 (offsets 149–149), всего в таблице 150
+%4|1797083382.533|SESSTMOUT|rdkafka#consumer-1| [thrd:main]: Consumer group session timed out (in join-state steady) after 143156 ms without a successful response from the group coordinator (broker 1, last error was Success): revoking assignment and rejoining group
+%4|1797084328.977|SESSTMOUT|rdkafka#consumer-1| [thrd:main]: Consumer group session timed out (in join-state steady) after 899326 ms without a successful response from the group coordinator (broker 1, last error was Success): revoking assignment and rejoining group
+%5|1797159972.366|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out FetchRequest in flight (after 911266ms, timeout #0)
+%4|1797159972.471|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%4|1797159972.475|SESSTMOUT|rdkafka#consumer-1| [thrd:main]: Consumer group session timed out (in join-state steady) after 912669 ms without a successful response from the group coordinator (broker 1, last error was Success): revoking assignment and rejoining group
+%4|1797164570.327|SESSTMOUT|rdkafka#consumer-1| [thrd:main]: Consumer group session timed out (in join-state steady) after 950137 ms without a successful response from the group coordinator (broker 1, last error was Success): revoking assignment and rejoining group
+%5|1797164570.329|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out FetchRequest in flight (after 947902ms, timeout #0)
+%4|1797164570.329|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%4|1797169280.304|SESSTMOUT|rdkafka#consumer-1| [thrd:main]: Consumer group session timed out (in join-state steady) after 834292 ms without a successful response from the group coordinator (broker 1, last error was Success): revoking assignment and rejoining group
+%4|1797173821.953|SESSTMOUT|rdkafka#consumer-1| [thrd:main]: Consumer group session timed out (in join-state steady) after 921048 ms without a successful response from the group coordinator (broker 1, last error was Success): revoking assignment and rejoining group
+%5|1797178407.648|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out FetchRequest in flight (after 1030230ms, timeout #0)
+%4|1797178407.745|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%4|1797178407.749|SESSTMOUT|rdkafka#consumer-1| [thrd:main]: Consumer group session timed out (in join-state steady) after 1031099 ms without a successful response from the group coordinator (broker 1, last error was Success): revoking assignment and rejoining group
+%5|1797179345.357|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 937573ms, timeout #0)
+%4|1797179345.357|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797180140.536|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 794653ms, timeout #0)
+%4|1797180140.544|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797181053.483|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 912857ms, timeout #0)
+%4|1797181053.486|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797182006.081|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 952570ms, timeout #0)
+%4|1797182006.081|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797182963.789|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 957702ms, timeout #0)
+%4|1797182963.789|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797183800.405|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 836603ms, timeout #0)
+%4|1797183800.405|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797184867.248|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out FetchRequest in flight (after 1054268ms, timeout #0)
+%4|1797184867.342|SESSTMOUT|rdkafka#consumer-1| [thrd:main]: Consumer group session timed out (in join-state steady) after 1055795 ms without a successful response from the group coordinator (broker 1, last error was Success): revoking assignment and rejoining group
+%4|1797184867.342|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797185868.907|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 1001541ms, timeout #0)
+%4|1797185868.908|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797186871.519|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 1002608ms, timeout #0)
+%4|1797186871.520|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797187460.793|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 588659ms, timeout #0)
+%4|1797187460.794|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797188526.598|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 1065793ms, timeout #0)
+%4|1797188526.598|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797189503.310|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 976707ms, timeout #0)
+%4|1797189503.310|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797190486.864|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 983544ms, timeout #0)
+%4|1797190486.963|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797191121.660|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 634656ms, timeout #0)
+%4|1797191121.661|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%4|1797192071.792|SESSTMOUT|rdkafka#consumer-1| [thrd:main]: Consumer group session timed out (in join-state steady) after 945203 ms without a successful response from the group coordinator (broker 1, last error was Success): revoking assignment and rejoining group
+%5|1797192071.793|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out FetchRequest in flight (after 942666ms, timeout #0)
+%4|1797192071.895|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797193065.681|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 993771ms, timeout #0)
+%4|1797193065.683|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797194066.376|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 1000591ms, timeout #0)
+%4|1797194066.376|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797194782.011|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 715628ms, timeout #0)
+%4|1797194782.012|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797195725.749|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 943720ms, timeout #0)
+%4|1797195725.750|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797196703.466|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 977625ms, timeout #0)
+%4|1797196703.466|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797197772.005|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 1068528ms, timeout #0)
+%4|1797197772.005|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%4|1797198441.600|SESSTMOUT|rdkafka#consumer-1| [thrd:main]: Consumer group session timed out (in join-state steady) after 665191 ms without a successful response from the group coordinator (broker 1, last error was Success): revoking assignment and rejoining group
+%5|1797198441.601|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out FetchRequest in flight (after 665187ms, timeout #0)
+%4|1797198441.601|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797199455.811|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 1013187ms, timeout #0)
+%4|1797199455.811|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797200362.626|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 906782ms, timeout #0)
+%4|1797200362.726|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797201346.327|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 983595ms, timeout #0)
+%4|1797201346.327|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797202420.604|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 1074258ms, timeout #0)
+%4|1797202420.607|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%4|1797203331.438|SESSTMOUT|rdkafka#consumer-1| [thrd:main]: Consumer group session timed out (in join-state steady) after 906794 ms without a successful response from the group coordinator (broker 1, last error was Success): revoking assignment and rejoining group
+%5|1797203331.440|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out FetchRequest in flight (after 906286ms, timeout #0)
+%4|1797203331.440|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797204310.502|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 978554ms, timeout #0)
+%4|1797204310.509|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797205269.221|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 958664ms, timeout #0)
+%4|1797205269.221|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797206253.911|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 984671ms, timeout #0)
+%4|1797206253.911|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797206667.527|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 413611ms, timeout #0)
+%4|1797206667.528|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797207619.328|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 951789ms, timeout #0)
+%4|1797207619.423|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797208635.141|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 1015622ms, timeout #0)
+%4|1797208635.141|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797209677.819|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 1042673ms, timeout #0)
+%4|1797209677.819|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797210700.386|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out FetchRequest in flight (after 1018087ms, timeout #0)
+%4|1797210700.386|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%4|1797210700.386|SESSTMOUT|rdkafka#consumer-1| [thrd:main]: Consumer group session timed out (in join-state steady) after 1019605 ms without a successful response from the group coordinator (broker 1, last error was Success): revoking assignment and rejoining group
+%5|1797211675.077|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 974667ms, timeout #0)
+%4|1797211675.172|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797212540.850|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 865653ms, timeout #0)
+%4|1797212540.851|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797213449.174|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 908308ms, timeout #0)
+%4|1797213449.174|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797214461.757|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 1012545ms, timeout #0)
+%4|1797214461.757|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797215539.407|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 1077645ms, timeout #0)
+%4|1797215539.407|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797216609.052|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 1069629ms, timeout #0)
+%4|1797216609.053|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797217549.771|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 940658ms, timeout #0)
+%4|1797217549.867|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797218478.813|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out FetchRequest in flight (after 923987ms, timeout #0)
+%4|1797218478.820|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%4|1797218478.820|SESSTMOUT|rdkafka#consumer-1| [thrd:main]: Consumer group session timed out (in join-state steady) after 925496 ms without a successful response from the group coordinator (broker 1, last error was Success): revoking assignment and rejoining group
+%5|1797219417.466|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 938622ms, timeout #0)
+%4|1797219417.467|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797219801.022|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 383538ms, timeout #0)
+%4|1797219801.022|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797220637.161|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 836122ms, timeout #0)
+%4|1797220637.162|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797221627.979|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 990808ms, timeout #0)
+%4|1797221627.979|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797222605.635|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out FetchRequest in flight (after 949019ms, timeout #0)
+%4|1797222605.735|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%4|1797222605.688|SESSTMOUT|rdkafka#consumer-1| [thrd:main]: Consumer group session timed out (in join-state steady) after 951605 ms without a successful response from the group coordinator (broker 1, last error was Success): revoking assignment and rejoining group
+%5|1797223461.319|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 855553ms, timeout #0)
+%4|1797223461.320|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797224559.678|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 1098318ms, timeout #0)
+%4|1797224559.678|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797225623.180|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 1063495ms, timeout #0)
+%4|1797225623.181|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797226552.802|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 929613ms, timeout #0)
+%4|1797226552.802|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%4|1797227120.630|SESSTMOUT|rdkafka#consumer-1| [thrd:main]: Consumer group session timed out (in join-state steady) after 564074 ms without a successful response from the group coordinator (broker 1, last error was Success): revoking assignment and rejoining group
+%5|1797227120.630|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out FetchRequest in flight (after 563067ms, timeout #0)
+%4|1797227120.630|REQTMOUT|rdkafka#consumer-1| [thrd:localhost:9092/1]: localhost:9092/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797228035.768|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 915112ms, timeout #0)
+%4|1797228035.769|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797229021.396|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 985614ms, timeout #0)
+%4|1797229021.396|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797229952.013|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 930609ms, timeout #0)
+%4|1797229952.014|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797230780.651|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 828596ms, timeout #0)
+%4|1797230780.651|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797231849.853|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 1069194ms, timeout #0)
+%4|1797231849.853|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797232850.353|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 1000491ms, timeout #0)
+%4|1797232850.353|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797233865.978|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 1015617ms, timeout #0)
+%4|1797233865.978|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%4|1797234441.215|SESSTMOUT|rdkafka#consumer-1| [thrd:main]: Consumer group session timed out (in join-state steady) after 571018 ms without a successful response from the group coordinator (broker 1, last error was Success): revoking assignment and rejoining group
+%5|1797235352.573|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 911342ms, timeout #0)
+%4|1797235352.573|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797236248.091|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 895502ms, timeout #0)
+%4|1797236248.092|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797237185.109|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 936999ms, timeout #0)
+%4|1797237185.110|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests
+%5|1797238046.450|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out JoinGroupRequest in flight (after 861316ms, timeout #0)
+%4|1797238046.450|REQTMOUT|rdkafka#consumer-1| [thrd:GroupCoordinator]: GroupCoordinator/1: Timed out 1 in-flight, 0 retry-queued, 0 out-queue, 0 partially-sent requests

@@ -1,0 +1,19 @@
+{
+  "model": "qwen2.5:1.5b",
+  "vacancies": 20,
+  "changed": 1,
+  "t_whole_total": 56.5,
+  "t_chunks_total": 69.0,
+  "t_whole_mean": 2.83,
+  "t_chunks_mean": 3.45,
+  "time_ratio": 1.22,
+  "whole": {
+    "гибрид": 19,
+    "удалённо": 1
+  },
+  "chunks": {
+    "гибрид": 20
+  },
+  "max_prompt_tokens": 1464,
+  "num_ctx": 16384
+}

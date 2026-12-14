@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "vacancies",
+  "description": "Топик vacancies: одна вакансия из слоя silver. Ключ сообщения — vacancy_id строкой.",
+  "type": "object",
+  "properties": {
+    "vacancy_id": {"type": "integer", "description": "номер вакансии"},
+    "name": {"type": "string", "description": "название"},
+    "description": {"type": "string", "description": "текст описания"},
+    "experience": {"type": ["string", "null"], "description": "требуемый опыт из hh (своё поле, помогает определить грейд)"},
+    "sent_at": {"type": "string", "format": "date-time", "description": "время отправки в топик, ISO 8601", "examples": ["2026-12-10T19:05:00"]}
+  },
+  "required": ["vacancy_id", "name", "description", "sent_at"],
+  "additionalProperties": false
+}

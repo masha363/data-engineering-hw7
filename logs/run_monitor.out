@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/golubevamaria/rustfs-lab/stream-hw/monitor.py", line 50, in <module>
+    v_end, v_done = offsets(decision, TOPIC_VACANCIES)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/golubevamaria/rustfs-lab/stream-hw/monitor.py", line 26, in offsets
+    committed = c.committed([tp], timeout=10)[0].offset
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+cimpl.KafkaException: KafkaError{code=NOT_COORDINATOR,val=16,str="Failed to get committed offsets: Broker: Not coordinator"}

@@ -1,0 +1,32 @@
+{
+  "model": "qwen2.5:3b",
+  "vacancies": 20,
+  "changed": 4,
+  "correct_whole": 11,
+  "correct_chunks": 11,
+  "t_whole_total": 158.6,
+  "t_chunks_total": 270.6,
+  "t_whole_mean": 7.93,
+  "t_chunks_mean": 13.53,
+  "time_ratio": 1.71,
+  "truth": {
+    "удалённо": 9,
+    "офис": 7,
+    "гибрид": 3,
+    "не указано": 1
+  },
+  "whole": {
+    "гибрид": 9,
+    "офис": 5,
+    "удалённо": 3,
+    "не указано": 3
+  },
+  "chunks": {
+    "гибрид": 9,
+    "офис": 5,
+    "удалённо": 4,
+    "не указано": 2
+  },
+  "max_prompt_tokens": 1697,
+  "num_ctx": 4096
+}

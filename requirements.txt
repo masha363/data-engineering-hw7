@@ -1,0 +1,5 @@
+confluent-kafka>=2.6
+pyiceberg[sql-sqlite,pyarrow]>=0.9,<0.11
+pyarrow>=17
+pandas>=2.1,<3
+requests
